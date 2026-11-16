@@ -67,7 +67,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-The repository contains 93 files of Node.js source, organised under `data/`, `public/`, `scripts/`, `src/`, `tests/`, `views/`. `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Full setup details: [`INSTALL.md`](INSTALL.md).
+The repository contains 81 files of Node.js source, organised under `data/`, `public/`, `scripts/`, `src/`, `tests/`, `views/`. `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Full setup details: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
